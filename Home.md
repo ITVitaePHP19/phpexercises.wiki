@@ -1,4 +1,4 @@
-Welcome to the phpexercises wiki!
+# Welcome to the phpexercises wiki!
 
 **useful links:**
 
